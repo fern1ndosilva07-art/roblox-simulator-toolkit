@@ -1,0 +1,24 @@
+{
+  "name": "RobloxSimulatorToolkit",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage",
+      "SimulatorToolkit": {
+        "$path": "src/ReplicatedStorage/SimulatorToolkit"
+      }
+    },
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "SimulatorToolkit": {
+        "$path": "src/ServerScriptService/SimulatorToolkit"
+      }
+    },
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "StarterPlayerScripts": {
+        "$path": "src/StarterPlayer/StarterPlayerScripts"
+      }
+    }
+  }
+}
